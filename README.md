@@ -1,6 +1,6 @@
 ### Hi, I'm gtfopanther
 
-Founder and managing director of [Abteilung 11](https://www.abteilung11.de), a software company based in Germany. I build web software end to end: data model, API, user interface and operations on our own servers. My focus is lean, secure SaaS products built with TypeScript, Angular and MongoDB.
+Founder & CEO of [Abteilung 11](https://www.abteilung11.de), a software company based in Germany. I build web software end to end: data model, API, user interface and operations on our own servers. My focus is lean, secure SaaS products built with TypeScript, Angular and MongoDB.
 
 ---
 
